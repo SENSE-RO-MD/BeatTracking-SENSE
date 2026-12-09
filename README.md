@@ -65,6 +65,10 @@ BEAST automatically uses CUDA when available and otherwise runs on CPU. To
 choose explicitly, pass `--device cpu` or `--device cuda`. The checkpoint is
 not included in this repository; `weights/` is ignored by Git.
 
+### Example of a generated visualization using BEATS:
+[![demo](docs/thumbnail.png)](assets/output.mp4)
+
+
 ## Project contents
 
 - `predict.py` is the supported command-line entry point.
@@ -74,8 +78,3 @@ not included in this repository; `weights/` is ignored by Git.
 - `requirements-beast.txt` contains dependencies for BEAST inference.
 - `requirements-visualizer.txt` contains the optional Pygame and video-rendering dependencies.
 
-Audio, model checkpoints, generated media, and local environment files are
-excluded from version control. Only publish audio and model files when you
-have permission to redistribute them. The license in `BEAST/LICENSE` applies
-to the upstream BEAST code; confirm the licensing for any other material
-before publishing.

@@ -13,10 +13,6 @@ beast_preds/
 librosa_preds/
 output/
 
-# Model checkpoints and training data
-weights/
-BEAST/data/*.npz
-
 # Editor and OS files
 .vscode/
 .idea/
