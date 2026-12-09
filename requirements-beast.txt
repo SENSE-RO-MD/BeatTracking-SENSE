@@ -1,0 +1,7 @@
+-r requirements.txt
+Cython<3
+madmom==0.16.1
+numpy>=1.23.5,<1.24
+scipy<1.13
+torch>=1.12
+typeguard<3

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local audio/video and generated predictions
+songs/
+*.mp3
+*.wav
+*.mp4
+beast_preds/
+librosa_preds/
+output/
+
+# Model checkpoints and training data
+weights/
+BEAST/data/*.npz
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

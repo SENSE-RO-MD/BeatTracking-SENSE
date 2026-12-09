@@ -1,0 +1,5 @@
+-r requirements.txt
+imageio-ffmpeg>=0.5.1
+opencv-python-headless>=4.8,<5
+pygame>=2.5,<3
+soundfile>=0.12
