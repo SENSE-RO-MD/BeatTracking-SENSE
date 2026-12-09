@@ -66,7 +66,7 @@ choose explicitly, pass `--device cpu` or `--device cuda`. The checkpoint is
 not included in this repository; `weights/` is ignored by Git.
 
 ### Example of a generated visualization using BEATS:
-[![demo](docs/thumbnail.png)](assets/output.mp4)
+[demo](assets/output.mp4)
 
 
 ## Project contents
