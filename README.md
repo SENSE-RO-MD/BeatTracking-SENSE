@@ -65,9 +65,14 @@ BEAST automatically uses CUDA when available and otherwise runs on CPU. To
 choose explicitly, pass `--device cpu` or `--device cuda`. The checkpoint is
 not included in this repository; `weights/` is ignored by Git.
 
-### Example of a generated visualization using BEATS:
-[demo](assets/output.mp4)
+### Examples of a prediction visualization using BEATS (enable sound):
 
+https://github.com/user-attachments/assets/c07020a8-6e9c-449e-95f4-fd09087ffe89
+
+https://github.com/user-attachments/assets/35cddfbd-7da7-4d44-bc97-f00cc9f4fa50
+
+- green lines indicate *beats*
+- blue lines indicate *downbeats*
 
 ## Project contents
 
